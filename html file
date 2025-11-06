@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe Layout</title>
+    <link rel="stylesheet" href="activity81.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">LOGO</div>
+
+        <div class="top-bar"></div>
+
+        <div class="search-bar"></div>
+
+        <div class="menu-buttons">
+            <div class="btn"></div>
+            <div class="btn"></div>
+            <div class="btn"></div>
+            <div class="btn"></div>
+            <div class="btn"></div>
+            <div class="btn"></div>
+        </div>
+    </header>
+
+    <aside class="sidebar">
+        Navigation
+    </aside>
+
+    <main class="content">
+        Content
+    </main>
+
+    <footer>
+        Footer
+    </footer>
+
+</div>
+
+</body>
+</html>
